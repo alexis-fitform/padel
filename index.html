@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make Alex a better padel player</title>
+<meta name="description" content="Entre todos, una máquina lanzapelotas de pádel para el cumpleaños de Alex (27 de diciembre).">
+<meta property="og:title" content="Make Alex a better padel player">
+<meta property="og:description" content="Este año no quiero regalos: quiero dejar de fallar bandejas. Mira cuánto llevamos y únete por Bizum.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--court:#1747b8;--deep:#0b2a72;--ball:#d8f23a;--ink:#0d1530;--paper:#f4f6fb;--line:#ffffff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:Archivo,Inter,sans-serif}
+a{color:inherit}
+header{background:var(--court);color:#fff;position:relative;overflow:hidden}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;padding:40px 20px 36px}
+.kick{font-weight:600;font-size:14px;opacity:.85;margin:0 0 10px}
+h1{font-size:clamp(36px,7vw,64px);line-height:1;font-weight:900;margin:0 0 16px;letter-spacing:-.01em}
+.lead{font-size:18px;max-width:34em;margin:0;opacity:.95}
+.court svg{width:100%;height:auto;display:block}
+.card{background:#fff;border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(13,21,48,.10)}
+.tally{margin-top:-26px;position:relative;z-index:2}
+.nums{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.big{font-size:clamp(40px,9vw,64px);font-weight:900;line-height:1;color:var(--deep)}
+.of{font-size:18px;font-weight:600;color:#4a5578}
+.bar{height:18px;background:#e3e8f5;border-radius:99px;overflow:hidden;margin:16px 0 12px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--court),#3f7bff);border-radius:99px;transition:width 1.2s ease}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat b{display:block;font-family:Archivo;font-size:24px;font-weight:900;color:var(--deep)}
+.stat span{font-size:13px;color:#4a5578}
+.upd{font-size:13px;color:#4a5578;margin:12px 0 0}
+section{padding:34px 0 0}
+h2{font-size:clamp(26px,5vw,36px);line-height:1.05;margin:0 0 16px;font-weight:900;color:var(--deep)}
+.steps{display:grid;gap:12px;counter-reset:s;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--ball);color:var(--ink);font:900 18px Archivo;display:grid;place-items:center}
+.steps p{margin:7px 0 0}
+.copy{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px;background:var(--paper);border-radius:12px;padding:10px 12px}
+.copy code{font:700 20px Archivo;letter-spacing:.02em;color:var(--deep)}
+button{font:600 16px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:12px;border:0;background:var(--court);color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ball);outline-offset:2px}
+button.ok{background:#178a4c}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips button{background:#fff;color:var(--deep);border:2px solid var(--court)}
+.chips button[aria-pressed=true]{background:var(--court);color:#fff}
+.hint{font-size:14px;color:#4a5578;margin:8px 0 0}
+.check{background:var(--deep);color:#fff;border-radius:18px;padding:22px;margin-top:22px}
+.check h3{margin:0 0 8px;font:900 22px Archivo}
+.name{display:inline-block;background:var(--ball);color:var(--ink);font:900 clamp(20px,5vw,28px) Archivo;padding:6px 14px;border-radius:10px;margin:6px 0 10px}
+.check p{margin:6px 0}
+.safe{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.safe .card{padding:18px}
+.safe h3{margin:0 0 6px;font:700 17px Archivo;color:var(--deep)}
+.safe p{margin:0;font-size:15px}
+footer{margin:40px 0 0;background:var(--deep);color:#dfe6ff;padding:26px 0 34px;font-size:14px}
+footer p{margin:4px 0}
+#confetti{position:fixed;inset:0;pointer-events:none;z-index:9}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);padding-top:30px}.court{order:-1;max-width:420px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat b{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <div>
+      <p class="kick">27 de diciembre · El regalo de cumpleaños de Alex</p>
+      <h1>Make Alex a better padel player.</h1>
+      <p class="lead">Este año no quiero regalos: quiero dejar de fallar bandejas. Entre todos, una máquina lanzapelotas <b>PUSUN Padel Smart Pro</b> para entrenar cuando quiera.</p>
+    </div>
+    <div class="court" aria-hidden="true">
+      <svg viewBox="0 0 420 300">
+        <rect x="10" y="20" width="400" height="260" rx="10" fill="#0f3a9e"/>
+        <rect x="30" y="40" width="360" height="220" fill="none" stroke="#fff" stroke-width="3"/>
+        <line x1="210" y1="40" x2="210" y2="260" stroke="#fff" stroke-width="5" stroke-dasharray="4 6"/>
+        <line x1="95" y1="40" x2="95" y2="260" stroke="#fff" stroke-width="3"/>
+        <line x1="325" y1="40" x2="325" y2="260" stroke="#fff" stroke-width="3"/>
+        <line x1="95" y1="150" x2="325" y2="150" stroke="#fff" stroke-width="3"/>
+        <g transform="translate(290 170)">
+          <rect x="0" y="30" width="80" height="60" rx="10" fill="#111a3a"/>
+          <rect x="6" y="36" width="68" height="10" rx="5" fill="#2b3766"/>
+          <circle cx="16" cy="92" r="8" fill="#000"/><circle cx="64" cy="92" r="8" fill="#000"/>
+          <path d="M18 30 L62 30 L70 0 L10 0 Z" fill="#1c2a5c"/>
+          <circle cx="26" cy="10" r="8" fill="#d8f23a"/><circle cx="42" cy="8" r="8" fill="#d8f23a"/><circle cx="56" cy="12" r="8" fill="#d8f23a"/>
+          <rect x="-26" y="44" width="30" height="16" rx="6" fill="#2b3766"/>
+        </g>
+        <path d="M262 222 Q190 90 70 120" fill="none" stroke="#d8f23a" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+        <circle cx="70" cy="120" r="10" fill="#d8f23a"/>
+        <circle cx="160" cy="118" r="7" fill="#d8f23a" opacity=".6"/>
+        <circle cx="220" cy="140" r="6" fill="#d8f23a" opacity=".35"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="card tally" aria-live="polite">
+    <div class="nums"><span class="big" id="total">— €</span><span class="of">de <span id="goal">1.349 €</span></span></div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barwrap"><i id="bar"></i></div>
+    <div class="stats">
+      <div class="stat"><b id="pct">—</b><span>conseguido</span></div>
+      <div class="stat"><b id="people">—</b><span>participantes</span></div>
+      <div class="stat"><b id="days">—</b><span id="dayslbl">días para el 27</span></div>
+    </div>
+    <p class="upd" id="upd">El contador solo suma aportaciones que Alex ya ha comprobado en su banco.</p>
+  </div>
+
+  <section>
+    <h2>Cómo participar (2 minutos)</h2>
+    <ol class="steps">
+      <li><div><p><b>Elige cuánto quieres poner.</b> Lo que te apetezca, de verdad.</p>
+        <div class="chips" id="chips"></div>
+        <p class="hint" id="amtHint">Es solo orientativo: el importe lo escribes tú en tu Bizum.</p></div></li>
+      <li><div><p><b>Copia el número de Alex.</b></p>
+        <div class="copy"><code id="phone">677 140 771</code><button type="button" id="cpPhone">Copiar número</button></div></div></li>
+      <li><div><p><b>Copia el concepto</b> y añade tu nombre detrás.</p>
+        <div class="copy"><code id="concept">PADEL2712</code><button type="button" id="cpConcept">Copiar concepto</button></div></div></li>
+      <li><div><p><b>Abre la app de tu banco</b> › Bizum › Enviar dinero. Pega el número, pon el importe y el concepto.</p></div></li>
+      <li><div><p><b>Antes de confirmar, comprueba el nombre</b> (abajo). Si coincide, confirma. Ya está: no hace falta mandar captura ni registrarte en nada.</p></div></li>
+    </ol>
+
+    <div class="check">
+      <h3>Antes de confirmar, tu banco tiene que mostrar:</h3>
+      <div class="name">Alexis Ortega Zafra</div>
+      <p>Algunos bancos lo muestran abreviado, como «Alexis O. Z.».</p>
+      <p><b>Si sale otro nombre, o te dice que ese número no tiene Bizum, para y no envíes.</b> Escríbele a Alex por vuestro WhatsApp de siempre.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Para que ningún euro se pierda</h2>
+    <div class="safe">
+      <div class="card"><h3>No lo repitas</h3><p>Si tu banco te confirma el envío, ya ha llegado, aunque todavía no lo veas aquí. Alex lo suma en cuanto lo comprueba.</p></div>
+      <div class="card"><h3>Si algo sale raro</h3><p>Si te da un error o no sabes si se envió, mira tus movimientos antes de volver a intentarlo.</p></div>
+      <div class="card"><h3>Esta web no pide nada</h3><p>Ni claves, ni códigos SMS, ni tarjeta. Y Alex no te va a mandar una «solicitud de Bizum» por sorpresa.</p></div>
+      <div class="card"><h3>¿Sin Bizum?</h3><p>Escríbele a Alex por WhatsApp al <a href="https://wa.me/34677140771">677 140 771</a> y te pasa otra forma de hacerlo.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Gracias por hacerlo posible. Alex no publica quién ha puesto qué: aquí solo aparece el total.</p>
+    <p>Objetivo: el precio de la máquina en Amazon, 1.349 €.</p>
+  </div>
+</footer>
+<canvas id="confetti" hidden></canvas>
+
+<script>
+{
+const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR0EoZxLH6taHYj_f6o_l1vrqs0jtIeXlVP6Sjb0FsAmeXfvVFm4NLX_KV9ija7hoDiy3ZrzmPUOSDT/pub?gid=1527842506const CSV_URL = "";single=trueconst CSV_URL = "";output=csv";        // se rellena con el enlace publicado de la pestaña PUBLICO
+const GOAL = 1349;
+const BDAY = new Date(2026, 11, 27);
+const $ = id => document.getElementById(id);
+const eur = n => n.toLocaleString("es-ES", {maximumFractionDigits: 2}) + " €";
+
+// cuenta atrás
+const today = new Date(); today.setHours(0,0,0,0);
+const d = Math.round((BDAY - today) / 864e5);
+if (d > 1) { $("days").textContent = d; }
+else if (d === 1) { $("days").textContent = "1"; $("dayslbl").textContent = "día para el 27"; }
+else if (d === 0) { $("days").textContent = "¡Hoy!"; $("dayslbl").textContent = "es el cumple"; }
+else { $("days").textContent = "✓"; $("dayslbl").textContent = "cumple celebrado"; }
+
+// cantidades
+const amounts = [10, 20, 25, 50, 100];
+$("chips").innerHTML = amounts.map(a => `<button type="button" aria-pressed="false" data-a="${a}">${a} €</button>`).join("") + `<button type="button" aria-pressed="false" data-a="">Otra</button>`;
+$("chips").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  for (const x of $("chips").children) x.setAttribute("aria-pressed", x === b);
+  $("amtHint").textContent = b.dataset.a ? `Pon ${b.dataset.a} € en tu Bizum.` : "Pon la cantidad que quieras en tu Bizum.";
+});
+
+// copiar
+function copy(btn, text, label) {
+  const done = () => { btn.textContent = "¡Copiado!"; btn.classList.add("ok"); setTimeout(() => { btn.textContent = label; btn.classList.remove("ok"); }, 1800); };
+  if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done, () => fallback(text, done));
+  else fallback(text, done);
+}
+function fallback(text, done) {
+  const t = document.createElement("textarea"); t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+  document.body.appendChild(t); t.select(); try { document.execCommand("copy"); done(); } catch (e) {} t.remove();
+}
+$("cpPhone").addEventListener("click", e => copy(e.currentTarget, "677140771", "Copiar número"));
+$("cpConcept").addEventListener("click", e => copy(e.currentTarget, "PADEL2712 ", "Copiar concepto"));
+
+// contador
+function num(s) {
+  s = String(s ?? "").replace(/[€\s\u00a0"]/g, "");
+  if (s.includes(",")) s = s.replace(/\./g, "").replace(",", ".");
+  const n = parseFloat(s); return isFinite(n) ? n : 0;
+}
+function parseRow(line) { // CSV simple con comillas
+  const out = []; let cur = "", q = false;
+  for (const ch of line) { if (ch === '"') q = !q; else if (ch === "," && !q) { out.push(cur); cur = ""; } else cur += ch; }
+  out.push(cur); return out;
+}
+function show(total, people, goal, last) {
+  const pct = goal > 0 ? total / goal * 100 : 0;
+  $("total").textContent = eur(total);
+  $("goal").textContent = eur(goal);
+  $("pct").textContent = Math.floor(pct) + " %";
+  $("people").textContent = people;
+  $("bar").style.width = Math.min(pct, 100) + "%";
+  $("barwrap").setAttribute("aria-valuenow", Math.min(Math.round(pct), 100));
+  $("upd").textContent = (last ? `Último apunte comprobado: ${last}. ` : "") + "Solo suma aportaciones que Alex ya ha comprobado en su banco.";
+  if (pct >= 100) party();
+}
+async function load() {
+  if (!CSV_URL) { show(0, 0, GOAL, ""); return; }
+  try {
+    const r = await fetch(CSV_URL + (CSV_URL.includes("?") ? "&" : "?") + "t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw 0;
+    const rows = (await r.text()).trim().split(/\r?\n/);
+    const v = parseRow(rows[1] || "");
+    show(num(v[0]), Math.round(num(v[1])), num(v[2]) || GOAL, (v[3] || "").trim());
+  } catch (e) {
+    $("upd").textContent = "No se ha podido cargar el total ahora mismo. Vuelve a abrir la página en un rato.";
+  }
+}
+load();
+setInterval(load, 120000);
+
+// confeti al llegar al objetivo
+let partied = false;
+function party() {
+  if (partied || matchMedia("(prefers-reduced-motion: reduce)").matches) return; partied = true;
+  const c = $("confetti"), x = c.getContext("2d"); c.hidden = false;
+  const W = c.width = innerWidth, H = c.height = innerHeight;
+  const cols = ["#d8f23a", "#1747b8", "#ffffff", "#3f7bff"];
+  const ps = Array.from({length: 160}, () => ({x: Math.random() * W, y: -20 - Math.random() * H, r: 4 + Math.random() * 6, v: 2 + Math.random() * 4, s: Math.random() * 2 - 1, c: cols[Math.floor(Math.random() * cols.length)]}));
+  let f = 0;
+  (function tick() {
+    x.clearRect(0, 0, W, H);
+    for (const p of ps) { p.y += p.v; p.x += p.s; x.fillStyle = p.c; x.beginPath(); x.arc(p.x, p.y, p.r, 0, 7); x.fill(); }
+    if (++f < 260) requestAnimationFrame(tick); else c.hidden = true;
+  })();
+}
+}
+</script>
+</body>
+</html>
