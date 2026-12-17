@@ -156,7 +156,7 @@ const CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR0EoZxLH6taHYj
 const GOAL = 1349;
 const BDAY = new Date(2026, 11, 27);
 const $ = id => document.getElementById(id);
-const eur = n => n.toLocaleString("es-ES", {maximumFractionDigits: 2}) + " €";
+const eur = n => { const [i, d] = (Math.round(n * 100) / 100).toFixed(2).split("."); return i.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (d === "00" ? "" : "," + d) + " €"; };
 
 // cuenta atrás
 const today = new Date(); today.setHours(0,0,0,0);
